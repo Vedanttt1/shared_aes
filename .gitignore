@@ -1,0 +1,14 @@
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.ip_user_files/
+.Xil/
+*.jou
+*.log
+*.str
+*.wdb
+*.bit
+*.ltx
+*.dcp
+*.bak
